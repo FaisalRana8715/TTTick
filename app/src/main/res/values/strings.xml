@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TTTick</string>
+    <string name="service_label">TTTick automation</string>
+    <string name="service_description">Clicks follow and unfollow buttons inside TikTok. Only acts while TikTok is on screen.</string>
+</resources>
